@@ -1,0 +1,39 @@
+{
+  "name": "Luminho - Tutor Mágico",
+  "short_name": "Luminho",
+  "description": "Tutor mágico e lúdico para crianças de 7 a 12 anos",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0c29",
+  "theme_color": "#302b63",
+  "orientation": "portrait-primary",
+  "lang": "pt-BR",
+  "categories": ["education", "kids"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Socioemocional",
+      "url": "/?area=socioemocional",
+      "description": "Emoções e amizades"
+    },
+    {
+      "name": "Cognitivo",
+      "url": "/?area=cognitivo",
+      "description": "Raciocínio e memória"
+    }
+  ]
+}
